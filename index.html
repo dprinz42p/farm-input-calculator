@@ -40,4 +40,13 @@ input,select{width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:
 <div class="kpi light" style="margin-top:12px"><div class="kpi-lbl">Mineral &amp; Vitamin Premix (5% Fixed)</div><div class="kpi-val" id="f_mkg">50 kg</div><div class="kpi-sub">Bone meal, oyster shell, salt &amp; lysine/methionine</div></div>
 </div></div></div><script>
 function calcFeed(){const s=document.getElementById('sym').value,b=parseFloat(document.getElementById('batch').value)||0,tcp=parseFloat(document.getElementById('target_cp').value)||19,cg=parseFloat(document.getElementById('c_grain').value)||0,cp=parseFloat(document.getElementById('c_prot').value)||0,cm=parseFloat(document.getElementById('c_pre').value)||0;const baseBatch=b*0.95;const adjCp=tcp/0.95;const pShare=Math.min(1,Math.max(0,(adjCp-9)/(44-9)));const gShare=1-pShare;const gKg=baseBatch*gShare,pKg=baseBatch*pShare,mKg=b*0.05;const total=(gKg*cg)+(pKg*cp)+(mKg*cm);document.getElementById('f_cost').textContent=s+Math.round(total).toLocaleString();document.getElementById('f_perkg').textContent=s+(b>0?(total/b).toFixed(2):'0.00')+' per kg';document.getElementById('f_cp').textContent=tcp.toFixed(1)+'% CP';document.getElementById('f_gkg').textContent=Math.round(gKg)+' kg';document.getElementById('f_gpct').textContent=(b>0?(gKg/b*100).toFixed(1):0)+'% of batch';document.getElementById('f_pkg').textContent=Math.round(pKg)+' kg';document.getElementById('f_ppct').textContent=(b>0?(pKg/b*100).toFixed(1):0)+'% of batch';document.getElementById('f_mkg').textContent=Math.round(mKg)+' kg';}calcFeed();
-</script></body></html>
+</script><div style="max-width:900px;margin:20px auto;background:#fff;padding:22px;border-radius:12px;border:1px solid #cbd5e1">
+<div style="font-size:11px;text-transform:uppercase;font-weight:700;color:#15803d;margin-bottom:4px">Recommended Farm &amp; Livestock Equipment</div>
+<h3 style="margin:0 0 8px;font-size:18px;color:#0f172a">Weigh Feed Rations &amp; Automate Farm Watering</h3>
+<p style="margin:0 0 12px;font-size:14px;color:#475569">Hit exact crude-protein batch ratios with heavy-duty platform scales and cut water waste with drip irrigation kits.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<a href="https://amazon.com" target="_blank" rel="sponsored noopener" style="background:#15803d;color:#fff;padding:9px 15px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600">Browse Farm Scales &amp; Drip Kits &rarr;</a>
+</div>
+<p style="margin:10px 0 0;font-size:11px;color:#64748b">Disclosure: Partner links above may earn us a small commission at no extra cost to you.</p>
+</div>
+</body></html>
